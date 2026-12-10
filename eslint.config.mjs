@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Storybook build output.
+    "storybook-static/**",
     // Research capture script (plain Node, not part of the app).
     "docs/**",
   ]),

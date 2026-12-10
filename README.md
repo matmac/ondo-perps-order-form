@@ -15,6 +15,7 @@ In a codespace the app installs and starts on its own, and the preview opens bes
 npm install
 npm run dev
 npm test     # order logic: the brief's fixtures, formulas, formatting
+npm run storybook   # every component and state, http://localhost:6006
 ```
 
 Open http://localhost:3000.
@@ -31,7 +32,7 @@ Open http://localhost:3000.
 | --- | --- |
 | Design tokens (source, DTCG 2025.10) | `tokens/` · build with `npm run tokens` |
 | Tokens used by the app | `src/styles/tokens.css` (generated) |
-| Components | `src/components/` · showcase at `/components` |
+| Components | `src/components/` · showcase at `/components` · stories in `*.stories.tsx`, run with `npm run storybook` |
 | Order logic | `src/lib/order/` |
 | Guideline for extending the form | `GUIDELINES.md` |
 | Competitive research | `docs/research/competitive.md` |
