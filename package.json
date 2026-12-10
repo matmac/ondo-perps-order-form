@@ -10,7 +10,9 @@
     "lint": "eslint && node scripts/check-tokens.mjs",
     "tokens": "node tokens/build.mjs && cp tokens/dist/tokens.css src/styles/tokens.css",
     "lint:tokens": "node scripts/check-tokens.mjs",
-    "test": "node --test src/**/*.test.ts"
+    "test": "node --test src/**/*.test.ts",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
   },
   "dependencies": {
     "next": "16.4.6",
@@ -18,12 +20,16 @@
     "react-dom": "19.3.0"
   },
   "devDependencies": {
+    "@storybook/addon-docs": "^11.0.4",
+    "@storybook/nextjs-vite": "^11.0.4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
+    "storybook": "^11.0.4",
+    "style-dictionary": "^5.8.0",
     "typescript": "^5",
-    "style-dictionary": "^5.8.0"
+    "vite": "^8.4.2"
   }
 }
